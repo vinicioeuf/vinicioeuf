@@ -9,7 +9,7 @@
 
 <br/>
 
-<a href="https://vinicioeufrazi.netlify.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0B1120?style=for-the-badge&logo=netlify&logoColor=60A5FA" alt="Portfólio" /></a>
+<a href="https://vinicioeufrazio.vercel.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0B1120?style=for-the-badge&logo=netlify&logoColor=60A5FA" alt="Portfólio" /></a>
 <a href="https://www.linkedin.com/in/vinicio-eufrazio-8a64a61a3/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:vinicioseufrazio3@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
 <a href="https://instagram.com/vinimvdz"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
